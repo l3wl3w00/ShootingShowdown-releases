@@ -1,0 +1,880 @@
+{
+  "format": 1,
+  "protocol": 17,
+  "version": 1,
+  "health": {
+    "baseMax": 130,
+    "barSegment": 25,
+    "lowFraction": 0.3
+  },
+  "weapons": {
+    "pistol": {
+      "magazine": 8,
+      "reloadSeconds": 1.0,
+      "modes": {
+        "singleShot": {
+          "cooldown": 0.35,
+          "sharedCooldown": 0.35,
+          "rounds": 1,
+          "recoil": 50,
+          "spawner": {
+            "speed": 1000,
+            "damage": 22
+          },
+          "heatShots": 1.0
+        },
+        "deadeye": {
+          "cooldown": 0.6,
+          "sharedCooldown": 0.35,
+          "rounds": 1,
+          "recoil": 60,
+          "charge": {
+            "seconds": 1.0,
+            "recoilAtFull": 160,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "speedUncharged": 1300,
+            "speedFullCharge": 2400,
+            "damageUncharged": 22,
+            "damageFullCharge": 60
+          },
+          "heatShots": 1.0
+        }
+      },
+      "heat": {
+        "perShot": 0.14,
+        "coolingPerSecond": 0.3
+      },
+      "paths": {
+        "marksman": {
+          "deadeyeChargeSeconds": 0.75,
+          "fullDamage": 70
+        },
+        "gunslinger": {
+          "cooldown": 0.28,
+          "magazine": 12,
+          "reloadSeconds": 0.7,
+          "streakHits": 3,
+          "streakWindow": 1.5,
+          "streakFactor": 2.0
+        }
+      }
+    },
+    "laser": {
+      "modes": {
+        "beam": {
+          "cooldown": 5.0,
+          "sharedCooldown": 5.0,
+          "rounds": 1,
+          "recoil": 100,
+          "spawner": {
+            "extraPowerAtFullCharge": 0.0
+          },
+          "heatShots": 1.0
+        },
+        "chargedBeam": {
+          "cooldown": 5.0,
+          "sharedCooldown": 5.0,
+          "rounds": 1,
+          "recoil": 100,
+          "charge": {
+            "seconds": 1.5,
+            "recoilAtFull": 800,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "extraPowerAtFullCharge": 0.6
+          },
+          "heatShots": 1.0
+        }
+      },
+      "projectiles": {
+        "beam": {
+          "baseDamage": 50,
+          "reach": 1640
+        }
+      },
+      "heat": {
+        "perShot": 0.55,
+        "coolingPerSecond": 0.22
+      },
+      "paths": {
+        "overclock": {
+          "cooldown": 4.0,
+          "chargeSeconds": 1.1,
+          "tierThreeCooldown": 3.2
+        },
+        "prism": {
+          "bounces": 1,
+          "fanSideDamage": 15,
+          "fanSpreadDegrees": 10,
+          "tierThreeBounces": 2,
+          "outpostFactor": 1.0
+        }
+      }
+    },
+    "ak47": {
+      "magazine": 30,
+      "reloadSeconds": 2.0,
+      "modes": {
+        "fullAuto": {
+          "cooldown": 0.1,
+          "sharedCooldown": 0.1,
+          "rounds": 1,
+          "recoil": 50,
+          "spawner": {
+            "speed": 1500,
+            "damage": 9
+          },
+          "heatShots": 1.0
+        },
+        "burst": {
+          "cooldown": 0.6,
+          "sharedCooldown": 0.6,
+          "rounds": 3,
+          "recoil": 120,
+          "spawner": {
+            "count": 3,
+            "interval": 0.08,
+            "speed": 1900,
+            "damage": 12,
+            "spread": 0.01
+          },
+          "heatShots": 1.0
+        }
+      },
+      "heat": {
+        "perShot": 0.08,
+        "coolingPerSecond": 0.3
+      },
+      "paths": {
+        "drumMag": {
+          "magazine": 45,
+          "reloadSeconds": 1.4
+        },
+        "shredder": {
+          "cooldown": 0.085,
+          "burstCount": 5,
+          "slowFactor": 0.8,
+          "slowSeconds": 0.4
+        }
+      }
+    },
+    "shotgun": {
+      "modes": {
+        "buckshot": {
+          "cooldown": 0.9,
+          "sharedCooldown": 0.4,
+          "rounds": 1,
+          "recoil": 500,
+          "spawner": {
+            "count": 8,
+            "speed": 1500,
+            "damage": 9,
+            "spread": 0.15
+          },
+          "heatShots": 1.0
+        },
+        "slug": {
+          "cooldown": 0.9,
+          "sharedCooldown": 0.4,
+          "rounds": 1,
+          "recoil": 300,
+          "spawner": {
+            "speed": 1800,
+            "damage": 50
+          },
+          "heatShots": 1.0
+        }
+      },
+      "heat": {
+        "perShot": 0.42,
+        "coolingPerSecond": 0.2
+      },
+      "paths": {
+        "breacher": {
+          "shovePerBlast": 400,
+          "structureFactor": 2,
+          "cooldown": 0.7
+        },
+        "dragonsBreath": {
+          "burnPerSecond": 4,
+          "burnSeconds": 3,
+          "strongBurnPerSecond": 6,
+          "strongBurnSeconds": 4,
+          "tickSeconds": 0.5,
+          "burstDamage": 20,
+          "burstRadius": 50
+        }
+      }
+    },
+    "bow": {
+      "modes": {
+        "arrow": {
+          "cooldown": 0.4,
+          "sharedCooldown": 0.35,
+          "rounds": 1,
+          "recoil": 40,
+          "charge": {
+            "seconds": 1.0,
+            "recoilAtFull": 0.0,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 2.5,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "speedUncharged": 700,
+            "speedFullCharge": 1800,
+            "damageUncharged": 12,
+            "damageFullCharge": 70
+          },
+          "heatShots": 1.0
+        },
+        "grapple": {
+          "cooldown": 3.5,
+          "sharedCooldown": 0.35,
+          "rounds": 1,
+          "recoil": 30,
+          "charge": {
+            "seconds": 0.8,
+            "recoilAtFull": 0.0,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "speedUncharged": 1000,
+            "speedFullCharge": 1700,
+            "damageUncharged": 6,
+            "damageFullCharge": 14,
+            "rangeUncharged": 160,
+            "rangeFullCharge": 600
+          },
+          "heatShots": 1.0
+        }
+      },
+      "projectiles": {
+        "arrow": {
+          "fallAcceleration": 900
+        },
+        "grapple": {
+          "fallAcceleration": 450
+        }
+      },
+      "heat": {
+        "perShot": 0.0,
+        "coolingPerSecond": 0.35
+      },
+      "paths": {
+        "hunter": {
+          "chargeSeconds": 0.8,
+          "fullDamage": 80,
+          "speedFactor": 1.25,
+          "fallFactor": 0.5
+        },
+        "grappler": {
+          "grappleCooldown": 2.0,
+          "ropeChargeFactor": 2.0,
+          "ropeChargeAfterSeconds": 1.0,
+          "yankImpulse": 500
+        }
+      }
+    },
+    "grenadeLauncher": {
+      "magazine": 4,
+      "reloadSeconds": 2.0,
+      "modes": {
+        "grenade": {
+          "cooldown": 0.8,
+          "sharedCooldown": 0.5,
+          "rounds": 1,
+          "recoil": 250,
+          "spawner": {
+            "speed": 1000,
+            "blast": {
+              "radius": 90,
+              "maxDamage": 50,
+              "minDamage": 13,
+              "maxPush": 1000,
+              "minPush": 350,
+              "minLift": 350
+            }
+          },
+          "heatShots": 1.0
+        },
+        "mine": {
+          "cooldown": 1.2,
+          "sharedCooldown": 0.5,
+          "rounds": 1,
+          "recoil": 120,
+          "spawner": {
+            "speed": 650,
+            "blast": {
+              "radius": 80,
+              "maxDamage": 70,
+              "minDamage": 22,
+              "maxPush": 950,
+              "minPush": 350,
+              "minLift": 350
+            }
+          },
+          "heatShots": 1.0
+        },
+        "clusterShell": {
+          "cooldown": 2.5,
+          "sharedCooldown": 0.5,
+          "rounds": 1,
+          "recoil": 250,
+          "charge": {
+            "seconds": 1.2,
+            "recoilAtFull": 450,
+            "fullChargeRounds": 2,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "speedUncharged": 350,
+            "speedFullCharge": 1250,
+            "clusterCharge": 0.99,
+            "bomblets": 4,
+            "blast": {
+              "radius": 85,
+              "maxDamage": 42,
+              "minDamage": 12,
+              "maxPush": 900,
+              "minPush": 350,
+              "minLift": 350
+            },
+            "bombletBlast": {
+              "radius": 55,
+              "maxDamage": 22,
+              "minDamage": 7,
+              "maxPush": 650,
+              "minPush": 250,
+              "minLift": 250
+            }
+          },
+          "heatShots": 1.0
+        }
+      },
+      "projectiles": {
+        "grenade": {
+          "fallAcceleration": 1400,
+          "fuseSeconds": 3.0,
+          "bombletSpreadDegrees": 110,
+          "openAirSpreadDegrees": 300,
+          "bombletMinSpeed": 280,
+          "bombletMaxSpeed": 480,
+          "bombletFuseSeconds": 1.6,
+          "bombletIgnoresContactSeconds": 0.15
+        },
+        "mine": {
+          "fallAcceleration": 1400,
+          "armSeconds": 0.5,
+          "tripSeconds": 0.15,
+          "lifetimeSeconds": 30.0,
+          "flightSeconds": 6.0,
+          "triggerRadius": 70,
+          "perPlayer": 2
+        }
+      },
+      "heat": {
+        "perShot": 0.3,
+        "coolingPerSecond": 0.2
+      },
+      "paths": {
+        "sticky": {
+          "stickFuseSeconds": 1.2,
+          "blastRadius": 110,
+          "stuckDamage": 65
+        },
+        "minefield": {
+          "perPlayer": 4,
+          "armSeconds": 0.25,
+          "lifetimeSeconds": 60.0,
+          "maxDamage": 80,
+          "maxPush": 1200
+        }
+      }
+    },
+    "rocketLauncher": {
+      "modes": {
+        "homingRocket": {
+          "cooldown": 3.0,
+          "sharedCooldown": 3.0,
+          "rounds": 1,
+          "recoil": 350,
+          "spawner": {
+            "speed": 650,
+            "turnRate": 3.2,
+            "lockDelay": 0.4,
+            "lifetime": 6.0,
+            "blast": {
+              "radius": 110,
+              "maxDamage": 70,
+              "minDamage": 24,
+              "maxPush": 1200,
+              "minPush": 400,
+              "minLift": 400
+            }
+          },
+          "heatShots": 1.0
+        },
+        "dumbfire": {
+          "cooldown": 3.0,
+          "sharedCooldown": 3.0,
+          "rounds": 1,
+          "recoil": 400,
+          "spawner": {
+            "speed": 1300,
+            "turnRate": 3.2,
+            "lockDelay": 0.4,
+            "lifetime": 4.0,
+            "blast": {
+              "radius": 95,
+              "maxDamage": 50,
+              "minDamage": 15,
+              "maxPush": 1150,
+              "minPush": 400,
+              "minLift": 400
+            }
+          },
+          "heatShots": 1.0
+        },
+        "salvo": {
+          "cooldown": 3.0,
+          "sharedCooldown": 3.0,
+          "rounds": 1,
+          "recoil": 300,
+          "charge": {
+            "seconds": 1.2,
+            "recoilAtFull": 0.0,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "spawner": {
+            "speed": 720,
+            "turnRate": 4.2,
+            "lockDelay": 0.15,
+            "lockStagger": 0.12,
+            "lifetime": 4.0,
+            "fanDegrees": 16,
+            "jitterDegrees": 4,
+            "maxRockets": 3,
+            "secondRocketCharge": 0.5,
+            "blast": {
+              "radius": 60,
+              "maxDamage": 25,
+              "minDamage": 8,
+              "maxPush": 650,
+              "minPush": 250,
+              "minLift": 250
+            }
+          },
+          "heatShots": 1.0
+        }
+      },
+      "heat": {
+        "perShot": 0.1,
+        "coolingPerSecond": 0.2
+      },
+      "paths": {
+        "guided": {
+          "turnRate": 3.8,
+          "lockDelay": 0.25,
+          "cooldown": 2.4
+        },
+        "skyrocket": {
+          "selfThrowFactor": 1.3,
+          "dumbfireCooldown": 2.0,
+          "airborneDamageFactor": 1.15
+        }
+      }
+    },
+    "stormConduit": {
+      "modes": {
+        "arcBeam": {
+          "cooldown": 0.1,
+          "sharedCooldown": 0.1,
+          "rounds": 1,
+          "recoil": 10,
+          "heatShots": 1.0
+        },
+        "staticJump": {
+          "cooldown": 0.8,
+          "sharedCooldown": 0.3,
+          "rounds": 1,
+          "recoil": 500,
+          "heatShots": 1.0
+        },
+        "rail": {
+          "cooldown": 0.8,
+          "sharedCooldown": 0.3,
+          "rounds": 1,
+          "recoil": 120,
+          "charge": {
+            "seconds": 0.8,
+            "recoilAtFull": 250,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "heatShots": 6.0
+        },
+        "ballLightning": {
+          "cooldown": 1.2,
+          "sharedCooldown": 0.3,
+          "rounds": 1,
+          "recoil": 0,
+          "charge": {
+            "seconds": 1.0,
+            "recoilAtFull": 0.0,
+            "fullChargeRounds": 0,
+            "fullHoldSeconds": 0.0,
+            "overheldCharge": 0.5
+          },
+          "heatShots": 1.0
+        }
+      },
+      "tuning": {
+        "capacity": 1.0,
+        "idleDrainPerSecond": 0.022222222222222223,
+        "drainPerTick": 0.0078,
+        "dudInterval": 0.35,
+        "jumpCost": 0.2,
+        "lowThreshold": 0.2,
+        "tickDamage": 7,
+        "range": 450,
+        "coneNearDegrees": 35,
+        "coneFarDegrees": 10,
+        "stickyConeFactor": 1.25,
+        "stickyRange": 480,
+        "heatTicksToCrack": 5,
+        "heatTicksToBreak": 5,
+        "heatResetTicks": 3
+      },
+      "quests": {
+        "tierOneDamage": 130,
+        "boltsCaught": 2,
+        "forkTicks": 20,
+        "railHits": 5,
+        "railHitMinDistance": 320,
+        "kills": 2
+      },
+      "upgrades": {
+        "groundedFactor": 0.6,
+        "capacitorCapacityFactor": 1.5,
+        "capacitorIdleDrainFactor": 0.5,
+        "lightningRodReach": 256,
+        "forkLinkDamage": 3,
+        "forkLinkCost": 0.003,
+        "forkLinkReach": 160,
+        "forkLinks": 2,
+        "forkQuestPlayers": 2,
+        "railDamage": 45,
+        "chargedRailDamage": 70,
+        "overchargeFactor": 2,
+        "overchargeCap": 125,
+        "railRange": 900,
+        "railCost": 0.125,
+        "chargedRailCost": 0.3,
+        "overchargeSeconds": 12.0,
+        "ballZapDamage": 10,
+        "ballZapInterval": 0.5,
+        "ballRadius": 64,
+        "ballSpeed": 80,
+        "ballLifetime": 6.0,
+        "maxBalls": 2,
+        "ballCost": 0.25,
+        "ballMinCharge": 0.5,
+        "callDownCost": 0.5,
+        "callDownPullSeconds": 6.0,
+        "beaconLifetime": 30.0
+      },
+      "heat": {
+        "perShot": 0.012,
+        "coolingPerSecond": 0.04
+      }
+    },
+    "shared": {
+      "explosion": {
+        "bodyReach": 45
+      }
+    }
+  },
+  "mapEvents": {
+    "jungleTemple": {
+      "eruption": {
+        "firstMin": 30,
+        "firstMax": 50,
+        "repeatMin": 60,
+        "repeatMax": 90,
+        "rainSeconds": 6,
+        "fireCount": 60,
+        "maxDrift": 90,
+        "fireballDamage": 20,
+        "fireballFallSpeed": 520
+      }
+    },
+    "godfall": {
+      "resurrection": {
+        "riseTime": 120,
+        "blastDamageFraction": 0.99,
+        "pushStrength": 2600,
+        "pushLift": 600
+      },
+      "heart": {
+        "maxHealth": 500,
+        "laserFactor": 0.3
+      },
+      "crystal": {
+        "maxHealth": 300,
+        "laserFactor": 0.3,
+        "respawnSeconds": 45
+      },
+      "beam": {
+        "sourceHeight": 320,
+        "warningSeconds": 2,
+        "firingSeconds": 10,
+        "damagePerSecond": 80,
+        "hitsPerSecond": 4,
+        "radiansPerSecond": 2.5,
+        "tileBurnSeconds": 1
+      }
+    },
+    "thunderhead": {
+      "storm": {
+        "normal": {
+          "lockTime": 1.65,
+          "strikeTime": 2.0,
+          "firstMin": 25,
+          "firstMax": 35,
+          "repeatMin": 18,
+          "repeatMax": 26
+        },
+        "supercell": {
+          "lockTime": 1.15,
+          "strikeTime": 1.5,
+          "firstMin": 10,
+          "firstMax": 14,
+          "repeatMin": 10,
+          "repeatMax": 14
+        },
+        "supercellAt": 150,
+        "markerSpeed": 260
+      },
+      "strike": {
+        "stopperDamage": 70,
+        "splashRadius": 96,
+        "splashDamage": 20,
+        "push": 650,
+        "minLift": 300
+      },
+      "rod": {
+        "maxHealth": 120,
+        "laserFactor": 0.3,
+        "cooldownSeconds": 20,
+        "arcReach": 448
+      },
+      "updraft": {
+        "offSeconds": 7,
+        "onSeconds": 5,
+        "acceleration": 3200,
+        "maxRiseSpeed": 650
+      }
+    }
+  },
+  "pickups": {
+    "weapon": {
+      "firstSpawn": 2,
+      "respawn": 8
+    },
+    "heal": {
+      "firstSpawn": 30,
+      "respawn": 30,
+      "amount": 130
+    },
+    "conduit": {
+      "firstSpawn": 15,
+      "respawn": 12
+    },
+    "testBox": {
+      "firstSpawn": 0.5,
+      "respawn": 1
+    },
+    "respawnJitter": 0.2
+  },
+  "movement": {
+    "speed": 500,
+    "backpedalFactor": 0.7,
+    "jumpVelocity": 700,
+    "airJumps": 1,
+    "gravity": 2000,
+    "drag": {
+      "floorFriction": 2.0,
+      "airFriction": 1.0,
+      "floorConstant": 200,
+      "airConstant": 100
+    },
+    "airDash": {
+      "distance": 224,
+      "seconds": 0.12,
+      "verticalShare": 0.5,
+      "carrySpeed": 350
+    },
+    "ledge": {
+      "catchRiseSpeed": 200,
+      "climbSeconds": 0.3
+    },
+    "grapple": {
+      "pullSpeed": 1100,
+      "pullAcceleration": 6000,
+      "arriveDistance": 56,
+      "maxSeconds": 1.0,
+      "exitSpeed": 450,
+      "knockImpulse": 400,
+      "controlFactor": 0.3
+    }
+  },
+  "perks": {
+    "singleHitCeiling": 80,
+    "categoryLimit": 3,
+    "situationalDamageCap": 2.0,
+    "maxSpeedFactor": 1.6,
+    "maxReduction": 0.6,
+    "offerCards": 3,
+    "tough": {
+      "health": 50
+    },
+    "regeneration": {
+      "perSecond": 4,
+      "tickSeconds": 1
+    },
+    "swift": {
+      "speed": 1.2
+    },
+    "rapidFire": {
+      "rate": 1.25
+    },
+    "power": {
+      "damage": 1.25
+    },
+    "lifesteal": {
+      "share": 0.25
+    },
+    "adrenaline": {
+      "below": 0.3,
+      "speed": 1.2,
+      "fireRate": 1.25
+    },
+    "kickback": {
+      "recoil": 1.5
+    },
+    "grudge": {
+      "perOpponent": 0.15,
+      "maxBonus": 0.5
+    },
+    "glassCannon": {
+      "damage": 1.6,
+      "health": 50
+    },
+    "echo": {
+      "delaySeconds": 0.4,
+      "damage": 0.4
+    },
+    "momentum": {
+      "from": 300,
+      "full": 900,
+      "bonus": 0.4,
+      "decay": 1000
+    },
+    "hotBarrel": {
+      "from": 0.45,
+      "bonus": 0.4
+    },
+    "deadMansSwitch": {
+      "fuseSeconds": 1.5
+    },
+    "poltergeist": {
+      "warnSeconds": 0.5,
+      "reachX": 700,
+      "reachY": 420,
+      "blast": {
+        "radius": 60,
+        "maxDamage": 30,
+        "minDamage": 8,
+        "maxPush": 700,
+        "minPush": 250,
+        "minLift": 250
+      }
+    },
+    "ricochet": {
+      "bounces": 1,
+      "damage": 1
+    },
+    "ambusher": {
+      "safeDistance": 400
+    },
+    "bully": {
+      "pushPerDamage": 10,
+      "liftShare": 0.35,
+      "windowSeconds": 0.5,
+      "windowCap": 600,
+      "blastFactor": 1.5
+    },
+    "lastBreath": {
+      "seconds": 3,
+      "saveDamage": 25,
+      "savedHealth": 25
+    },
+    "plated": {
+      "regrowSeconds": 8,
+      "windowSeconds": 0.2,
+      "factor": 0.5
+    },
+    "thickSkin": {
+      "flat": 3,
+      "floor": 0.6666666666666666
+    },
+    "lastStand": {
+      "factor": 0.6
+    },
+    "heavyBoots": {
+      "knock": 0.5,
+      "recoil": 0.5
+    },
+    "blastShield": {
+      "factor": 0.5
+    },
+    "insulated": {
+      "factor": 0.5,
+      "knock": 0
+    },
+    "stormchaser": {
+      "speed": 1.35,
+      "seconds": 6
+    },
+    "conductor": {
+      "rodDamage": 2,
+      "arcDamage": 80
+    },
+    "updraftRider": {
+      "riseSpeed": 900,
+      "fallSpeed": 300,
+      "seconds": 3
+    }
+  },
+  "lives": {
+    "min": 1,
+    "max": 10,
+    "default": 3,
+    "respawnSeconds": 8,
+    "spawnProtectionSeconds": 2
+  }
+}
